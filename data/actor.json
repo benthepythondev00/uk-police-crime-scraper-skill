@@ -1,0 +1,32 @@
+{
+  "actor": "benthepythondev/uk-police-crime-scraper",
+  "actor_id": "UAXDaf2mWUXlVenwq",
+  "name": "uk-police-crime-scraper",
+  "title": "UK Police Crime Scraper - Street-Level Open Data",
+  "description": "Collect street-level UK police crime records by coordinate and month with category, approximate street, outcome, context and mapped coordinates.",
+  "categories": [
+    "OTHER",
+    "BUSINESS",
+    "AUTOMATION"
+  ],
+  "store_url": "https://apify.com/benthepythondev/uk-police-crime-scraper",
+  "markdown_url": "https://apify.com/benthepythondev/uk-police-crime-scraper.md",
+  "mcp_url": "https://mcp.apify.com/?tools=benthepythondev/uk-police-crime-scraper",
+  "pricing_events": [
+    {
+      "event": "apify-actor-start",
+      "price_usd": 5e-05,
+      "title": "Actor Start"
+    },
+    {
+      "event": "apify-default-dataset-item",
+      "price_usd": 0.002,
+      "title": "result"
+    }
+  ],
+  "stats": {
+    "total_runs": 133,
+    "total_users": 2
+  },
+  "generated_from": "https://api.apify.com/v2/acts/benthepythondev~uk-police-crime-scraper"
+}

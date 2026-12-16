@@ -1,0 +1,29 @@
+# UK Police Crime Scraper Agent Skill
+
+> Portable SKILL.md skill for collecting street-level UK police crime and outcome records by latitude, longitude and month through the UK Police Crime Scraper Apify Actor.
+
+## Install
+
+- Command: `npx skills add benthepythondev00/uk-police-crime-scraper-skill --skill uk-police-crime-scraper -y`
+- Skill file: https://raw.githubusercontent.com/benthepythondev00/uk-police-crime-scraper-skill/main/skills/uk-police-crime-scraper/SKILL.md
+- Live Actor: https://apify.com/benthepythondev/uk-police-crime-scraper
+- MCP endpoint: https://mcp.apify.com/?tools=benthepythondev/uk-police-crime-scraper
+
+## What it does
+
+- Inputs: `latitude` (default 51.5074), `longitude` (default -0.1278), `month` (optional `YYYY-MM`, empty for latest published month), `maxResults` (1-1000, default 3)
+- Returns one JSON row per record: `crime_id`, `persistent_id`, `category`, `month`, `location_type`, `street_id`, `street_name`, `latitude`, `longitude`, `context`, `outcome_category`, `outcome_date`, `source_url`, `source`
+- Local filters in the bundled CLI: `--category`, `--outcome`, `--street`
+- Verified 2026-12-16: latest published month was `2026-10`, central London `2026-10` returned 4,542 API rows while the Actor caps at 1,000, and a zero-row request fails without pushing a sentinel row
+- Pricing: $0.002 per returned result plus $0.00005 Actor Start on the Apify Free plan at 512 MB (lower on paid plans); cap each run with `maxTotalChargeUsd`
+
+## Reference
+
+- Actor inputs: https://raw.githubusercontent.com/benthepythondev00/uk-police-crime-scraper-skill/main/skills/uk-police-crime-scraper/references/actor-inputs.md
+- Output fields: https://raw.githubusercontent.com/benthepythondev00/uk-police-crime-scraper-skill/main/skills/uk-police-crime-scraper/references/output-fields.md
+- Police.uk API notes: https://raw.githubusercontent.com/benthepythondev00/uk-police-crime-scraper-skill/main/skills/uk-police-crime-scraper/references/police-uk-api.md
+- Repository: https://github.com/benthepythondev00/uk-police-crime-scraper-skill
+
+## Attribution
+
+Built by Ben (benthepythondev on Apify): https://apify.com/benthepythondev
